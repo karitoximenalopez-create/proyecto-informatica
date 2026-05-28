@@ -1,0 +1,103 @@
+*{
+    margin: 0%;
+}
+
+:root{
+    --Pastel: rgb(252, 195, 227);
+}
+
+body{
+    background-color: #ffffff;
+}
+
+.Titulo{
+    width: 96%;
+    height: 200px;
+    background-color: var(--Pastel);
+    color: white;
+    margin-left: 2%;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 80px;
+}
+
+.Slogan{
+    width: 80%;
+    height: 100px;
+    background-color: var(--Pastel);
+    text-align: center;
+    margin-top: 6px;
+    margin-left: 10%;
+    font-size: 50px;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--Pastel);
+    padding: 10px;
+    margin-top: 5px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.Caja1{
+    width: 20%;
+    height: 600px;
+    float: left;
+    margin-left: 5%;
+    background-color: var(--Pastel);
+    margin-top: 5px;
+    font-size: 19px;
+}
+
+.Imagen1{
+    width: 40%;
+    height: 600px;
+    margin-left: 5%;
+    float: left;
+    margin-top: 5px;
+}
+
+.Caja2{
+    width: 20%;
+    height: 600px;
+    float: left;
+    margin-left: 5%;
+    background-color: var(--Pastel);
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+.Pie{
+    width: 94%;
+    height: 30px;
+    background-color: var(--Pastel);
+    text-align: center;
+    float: left;
+    margin-left: 3%;
+    margin-top: 5px;
+    font-size: 24px;
+    box-sizing: border-box;
+    color: black;
+}
+
+img{
+    width: 100%;
+    height: 100%;  
+}
+.fresas1{
+    width: 20px;
+    height: 200px;;
+    background-color: pink;
+    
+}

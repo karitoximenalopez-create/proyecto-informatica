@@ -1,0 +1,120 @@
+*{
+    margin: 0%;
+}
+
+:root{
+    --Pastel: rgb(255, 221, 240);
+}
+
+body{
+    background-color: #ffffff;
+}
+
+.Titulo{
+    width: 96%;
+    height: 200px;
+    background-color: var(--Pastel);
+    color: white;
+    margin-left: 2%;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 80px;
+}
+
+.Slogan{
+    width: 80%;
+    height: 100px;
+    background-color: var(--Pastel);
+    text-align: center;
+    margin-top: 6px;
+    margin-left: 10%;
+    font-size: 50px;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--Pastel);
+    padding: 10px;
+    margin-top: 5px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+.Caja1{
+    width: 45%;
+    height: 600px;
+    margin-top: 5%;
+    margin-left: 53%;
+    background-color:rgb(255, 221, 240); ;
+
+}
+.texto{
+    width: 35%;
+    text-align: center;
+    margin-top: -45%;
+    margin-left: 58%;
+}
+
+.Cajaimg{
+    width: 45%;
+    height: 450px;
+    margin-left: 3%;
+    margin-top: -35.6%;
+    background-color: rgb(255, 221, 240);;
+}
+img{
+    width: 100%;
+    height: 600px;
+    margin-left: 0%;
+    margin-top: -25.9%;
+    background-color: rgb(255, 221, 240);;
+}
+
+.comprar{ 
+    width: 170px;
+    height: 50px;
+    margin-top: 12%;
+    margin-left: 68.2%;
+    background-color: rgb(143, 255, 143);;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.comprar:hover{
+    background-color: rgb(143, 255, 143);
+    color: white;
+    transform: scale(1.1);
+    
+}
+.precio{
+    width: 35%;
+    text-align: center;
+    margin-top:-8%;
+    margin-left: 58%;
+    font-size: 20px;
+}
+.fotofresas{
+    width: 100%;
+    height: 100%;
+    margin-left: -130%;
+    margin-top: 50%;
+    transform: rotate(-90deg);
+
+}
+.fotofresas2{
+    width:50%;
+    height: 100%;
+    margin-left: 0%;
+    margin-top: 0%;
+}
